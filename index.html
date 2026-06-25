@@ -54,7 +54,21 @@ animation:float 10s infinite ease-in-out;
 @keyframes float{
 50%{transform:translateY(-60px) translateX(30px)}
 }
-
+@media (max-width: 768px) {
+    h1 {
+        font-size: 26px !important;
+        text-align: center;
+        word-wrap: break-word;
+    }
+    .hero-content {
+        width: 100% !important;
+        padding: 0 15px !important;
+        box-sizing: border-box;
+    }
+    p.desc {
+        font-size: 14px !important;
+    }
+}
 /* Hero */
 .hero{
 min-height:100vh;
